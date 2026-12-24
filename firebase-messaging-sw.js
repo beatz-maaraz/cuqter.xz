@@ -25,7 +25,7 @@ messaging.onBackgroundMessage((payload) => {
   const notificationTitle = payload.data?.title || 'New Message';
   const notificationOptions = {
     body: payload.data?.body || '',
-    icon: '/favicon.png',
+    icon: 'favicon.png',
     data: payload.data
   };
 
